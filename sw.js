@@ -1,7 +1,7 @@
 /* Training Log service worker: keeps the app available offline.
    When online it always loads the newest index.html, offline it uses the saved copy.
    After changing index.html, bump VERSION. */
-const VERSION = 'v5';
+const VERSION = 'v5.1';
 const CACHE = 'traininglog-en-' + VERSION;
 const FONTS = 'traininglog-fonts';
 const SHELL = [

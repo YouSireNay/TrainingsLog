@@ -1,6 +1,6 @@
 {
-  "name": "Training Log",
-  "short_name": "Training Log",
+  "name": "GymHub",
+  "short_name": "GymHub",
   "description": "Workout log with templates, rotation, history and charts",
   "lang": "en",
   "start_url": "./#workout",
